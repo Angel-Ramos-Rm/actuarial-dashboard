@@ -1,0 +1,40 @@
+# Entornos virtuales y bytecode de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Modelos exportados y archivos locales pesados
+*.joblib
+*.pkl
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# Reportes y archivos generados en ejecución
+*.pdf
+*.html
+
+# Secretos y configuración local
+.streamlit/secrets.toml
+.env
+
+# Editores y archivos del sistema
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
