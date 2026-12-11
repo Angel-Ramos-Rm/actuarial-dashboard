@@ -27,7 +27,6 @@ Este documento justifica formalmente el **porqué** (problemática estructural y
 9. [Generación de Datos Sintéticos y Diseño Experimental](#9-generación-de-datos-sintéticos-y-diseño-experimental)
 10. [Ingeniería de Software, Trazabilidad y Protocolos de Validación Matemática](#10-ingeniería-de-software-trazabilidad-y-protocolos-de-validación-matemática)
 11. [Limitaciones Metodológicas y Líneas de Extensión Futura](#11-limitaciones-metodológicas-y-líneas-de-extensión-futura)
-12. [Referencias Bibliográficas](#12-referencias-bibliográficas)
 
 ---
 
